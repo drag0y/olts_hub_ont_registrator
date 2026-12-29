@@ -1,0 +1,25 @@
+# Собственный токен
+SELF_TOKEN=
+
+# Tags
+EPON_TAG=epon_test
+GPON_TAG=gpon_test
+
+# Сервер NetBox
+NB_TOKEN=
+NB_URL=http://your_netbox
+
+# Community для подключения по SNMP
+SNMP_R=public
+SNMP_W=private
+
+# ip and port
+HOST=0.0.0.0
+PORT=5001
+DEBUG=False
+
+# Количество потоков при поиске и регистрации ОНУ (1-20)
+MAX_WORKERS=5
+
+# Файл для логирования
+LOGFILE=./logging/logging_autoreg.log

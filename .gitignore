@@ -1,0 +1,21 @@
+#
+*.un~
+
+#
+/*.pyc
+/*.swp
+*.log
+# Environments
+.env
+
+#
+__pycache__/
+
+#
+.idea/
+
+#
+onulist*
+
+#
+pyvenv.cfg
